@@ -23,7 +23,9 @@ Backend Express untuk frontend React di repositori `undangan`. Keduanya dideploy
 
 ## Deploy frontend
 
-Hubungkan repositori `undangan` ke Web App untuk domain frontend, misalnya `ciptala.com`. Gunakan preset **Express**, **Node.js 24.x**, build command **`npm run build`**, dan entry file **`scripts/serve-hostinger.js`**. Isi `BACKEND_URL=https://api.ciptala.com` dan `VITE_API_URL=/api` di environment Web App frontend. Entry file menyajikan `dist` dan meneruskan API ke backend.
+Hubungkan repositori `undangan` ke Web App untuk domain frontend, misalnya `ciptala.com`. Gunakan preset **Other (Lainnya)** dengan **Node.js 24.x**, build command **`npm run build`**, dan entry file **`scripts/serve-hostinger.js`**. Biarkan Output directory kosong jika opsional agar entry file dan `dist` berada dalam deployment aplikasi Node yang sama. Isi `BACKEND_URL=https://api.ciptala.com` dan `VITE_API_URL=/api` di environment Web App frontend. Build Vite menghasilkan `dist`, lalu entry file menyajikannya dan meneruskan API ke backend.
+
+Preset **Express** pada hPanel dapat menampilkan Entry file saja. Entry frontend memerlukan `dist/index.html` saat startup. Preset **Vite** dapat menyajikan frontend statis dengan `VITE_API_URL=https://api.ciptala.com/api`, tetapi rute proxy `/api` dan metadata undangan `/u/...` perlu ditangani terpisah.
 
 Setelah deploy, cek `/api/health` dari domain frontend, login admin, dan buka satu undangan terbit.
 
