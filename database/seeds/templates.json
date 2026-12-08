@@ -1,0 +1,802 @@
+[
+  {
+    "id": "elegant-gold-01",
+    "name": "Elegant Gold Wedding",
+    "category": "Pernikahan",
+    "description": "Emas hangat, bingkai klasik, dan cerita yang elegan.",
+    "img": "/assets/thumbnails/elegant-gold-01-dbebcf00deb2.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "botanical-sage-01",
+    "name": "Botanical Sage Wedding",
+    "category": "Pernikahan",
+    "description": "Hijau sage dan nuansa natural untuk hari bahagia.",
+    "img": "/assets/thumbnails/botanical-sage-01-4ebf63155ae7.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "pastel-birthday-01",
+    "name": "Pastel Birthday Party",
+    "category": "Ulang tahun",
+    "description": "Pastel ceria dan detail manis untuk pesta istimewa.",
+    "img": "/assets/thumbnails/pastel-birthday-01-da4e3a2861c8.webp",
+    "packageId": "silver"
+  },
+  {
+    "id": "rose-romance-01",
+    "name": "Rose Romance Wedding",
+    "category": "Pernikahan",
+    "description": "Blush romantis, bingkai floral, dan detail rose gold.",
+    "img": "/assets/thumbnails/rose-romance-01-52a9abdc663c.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "midnight-celestial-01",
+    "name": "Midnight Celestial Wedding",
+    "category": "Pernikahan",
+    "description": "Biru malam, aksen bintang, dan kilau champagne.",
+    "img": "/assets/thumbnails/midnight-celestial-01-58a53836c497.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "terracotta-bloom-01",
+    "name": "Terracotta Bloom Wedding",
+    "category": "Pernikahan",
+    "description": "Warna tanah hangat dan bentuk organik bernuansa bohemian.",
+    "img": "/assets/thumbnails/terracotta-bloom-01-582aaff8d0c0.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "ivory-pearl-01",
+    "name": "Ivory Pearl Wedding",
+    "category": "Pernikahan",
+    "description": "Putih ivory, garis halus, dan komposisi editorial minimalis.",
+    "img": "/assets/thumbnails/ivory-pearl-01-ab1b7cfb154d.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "little-moon-aqiqah-01",
+    "name": "Little Moon Aqiqah",
+    "category": "Aqiqah & khitan",
+    "description": "Biru lembut, bulan sabit, dan syukur atas hadirnya si kecil.",
+    "img": "/assets/thumbnails/little-moon-aqiqah-01-ed3ce234d55c.webp",
+    "packageId": "silver"
+  },
+  {
+    "id": "emerald-khitan-01",
+    "name": "Emerald Khitan Celebration",
+    "category": "Aqiqah & khitan",
+    "description": "Hijau emerald dan pola geometris untuk syukuran khitan.",
+    "img": "/assets/thumbnails/emerald-khitan-01-60a2f8b5041c.webp",
+    "packageId": "silver"
+  },
+  {
+    "id": "cosmic-birthday-01",
+    "name": "Cosmic Birthday Adventure",
+    "category": "Ulang tahun",
+    "description": "Ungu galaksi, bintang berkilau, dan pesta petualangan luar angkasa.",
+    "img": "/assets/thumbnails/cosmic-birthday-01-f0ce6b9fe8c9.webp",
+    "packageId": "silver"
+  },
+  {
+    "id": "lavender-vow-01",
+    "name": "Lavender Vow Wedding",
+    "category": "Pernikahan",
+    "description": "Lavender lembut, rangkaian bunga, dan nuansa romantis.",
+    "img": "/assets/thumbnails/lavender-vow-01-a76207b08c65.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "coastal-promise-01",
+    "name": "Coastal Promise Wedding",
+    "category": "Pernikahan",
+    "description": "Warna laut yang tenang dan aksen pesisir yang segar.",
+    "img": "/assets/thumbnails/coastal-promise-01-bcee8a17b058.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "garden-party-birthday-01",
+    "name": "Garden Party Birthday",
+    "category": "Ulang tahun",
+    "description": "Pesta taman penuh bunga, warna hangat, dan keceriaan.",
+    "img": "/assets/thumbnails/garden-party-birthday-01-75c07336985b.webp",
+    "packageId": "silver"
+  },
+  {
+    "id": "sunflower-vow-01",
+    "name": "Sunflower Vow Wedding",
+    "category": "Pernikahan",
+    "description": "Bunga matahari, dedaunan alami, dan nuansa hangat untuk hari istimewa.",
+    "img": "/assets/thumbnails/sunflower-vow-01-03a476e26dd8.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "burgundy-vow-01",
+    "name": "Burgundy Vow Wedding",
+    "category": "Pernikahan",
+    "description": "Merah hati, aksen champagne, dan suasana romantis yang berkelas.",
+    "img": "/assets/thumbnails/burgundy-vow-01-8a901ef2805b.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "pink-blush-01",
+    "name": "Pink Blush Wedding",
+    "category": "Pernikahan",
+    "description": "Nuansa pink lembut, aksen mawar, dan detail manis yang elegan.",
+    "img": "/assets/thumbnails/pink-blush-01-d95bc965687c.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "sunda-siger-01",
+    "name": "Sunda Siger Wedding",
+    "category": "Pernikahan",
+    "description": "Ornamen siger, kujang, dan janur dalam nuansa hijau hutan dan emas.",
+    "img": "/assets/thumbnails/sunda-siger-01-283e17463ae5.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "jawa-paes-01",
+    "name": "Jawa Paes Wedding",
+    "category": "Pernikahan",
+    "description": "Batik, kembar mayang, blangkon, dan paes dalam nuansa cokelat dan emas.",
+    "img": "/assets/thumbnails/jawa-paes-01-824de8e6c7dc.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "black-gold-01",
+    "name": "Black Gold Wedding",
+    "category": "Pernikahan",
+    "description": "Hitam pekat, detail emas, dan bingkai klasik untuk perayaan yang megah.",
+    "img": "/assets/thumbnails/black-gold-01-afc15d752781.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "white-gold-01",
+    "name": "White Gold Wedding",
+    "category": "Pernikahan",
+    "description": "Putih mutiara, aksen emas lembut, dan komposisi lapang yang anggun.",
+    "img": "/assets/thumbnails/white-gold-01-b3afdb12878d.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "minangkabau-01",
+    "name": "Minangkabau Wedding",
+    "category": "Pernikahan",
+    "description": "Merah marun dan emas dengan ornamen rumah gadang, songket, deta, dan mahkota.",
+    "img": "/assets/thumbnails/minangkabau-01-f977a0ad2f8e.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "betawi-01",
+    "name": "Betawi Wedding",
+    "category": "Pernikahan",
+    "description": "Hijau tua, merah, dan emas dengan safa, mahkota, kain Betawi, serta pelaminan.",
+    "img": "/assets/thumbnails/betawi-01-a05f521902ea.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "bali-01",
+    "name": "Bali Wedding",
+    "category": "Pernikahan",
+    "description": "Putih gading dan emas antik dengan destar, mahkota, bokor, serta ukiran Bali.",
+    "img": "/assets/thumbnails/bali-01-f0da7bc558d5.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "palembang-01",
+    "name": "Palembang Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Merah delima dan emas dengan mahkota, kain Palembang, pending, serta tepak.",
+    "img": "/assets/thumbnails/palembang-01-e86e1fbd75bb.webp"
+  },
+  {
+    "id": "makasar-01",
+    "name": "Makasar Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Hijau zamrud dan emas dengan passapu, pinang goyang, genno susun, serta kain Makasar.",
+    "img": "/assets/thumbnails/makasar-01-d159c4657d20.webp"
+  },
+  {
+    "id": "batak-01",
+    "name": "Batak Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Hitam arang, merah, dan tembaga dengan kain Batak, sortali, pinar, serta ornamen ukiran.",
+    "img": "/assets/thumbnails/batak-01-f3606131a9ac.webp"
+  },
+  {
+    "id": "aceh-01",
+    "name": "Aceh Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Hitam hangat, merah, dan emas dengan kupiah, mahkota, rencong, serta ornamen kain Aceh.",
+    "img": "/assets/thumbnails/aceh-01-e75c5829b5ec.webp"
+  },
+  {
+    "id": "papua-01",
+    "name": "Papua Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Warna pasir dan kayu dengan lukisan kulit kayu Asei, noken, tifa, serta manik-manik.",
+    "img": "/assets/thumbnails/papua-01-b948c636dda3.webp"
+  },
+  {
+    "id": "cream-pink-birthday-01",
+    "name": "Happy Birthday Cream Pink",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Krem hangat dan pink pastel dengan balon, kue, pita, serta kejutan kecil yang ceria.",
+    "img": "/assets/thumbnails/cream-pink-birthday-01-b668caeeb35a.webp"
+  },
+  {
+    "id": "black-gold-luxury-birthday-01",
+    "name": "Black Gold Luxury Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Hitam elegan dan emas champagne dengan balon, kue, bintang, serta kado untuk pesta berkelas.",
+    "img": "/assets/thumbnails/black-gold-luxury-birthday-01-78fb0c973283.webp"
+  },
+  {
+    "id": "cute-boy-birthday-01",
+    "name": "Cute Boy Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Biru ceria, mint, dan bintang kuning dengan balon, kue, serta kado untuk si kecil.",
+    "img": "/assets/thumbnails/cute-boy-birthday-01-a2cbd3f63805.webp"
+  },
+  {
+    "id": "cute-girl-birthday-01",
+    "name": "Cute Girl Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pink lembut, lavender, dan pita manis dengan balon serta kue untuk pesta kecil yang ceria.",
+    "img": "/assets/thumbnails/cute-girl-birthday-01-f6f7e997a191.webp"
+  },
+  {
+    "id": "rose-gold-elegant-birthday-01",
+    "name": "Rose Gold Elegant Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Blush, champagne, dan emas mawar dengan balon, pita, serta detail pesta yang anggun.",
+    "img": "/assets/thumbnails/rose-gold-elegant-birthday-01-75e24a05bb21.webp"
+  },
+  {
+    "id": "royal-gold-luxury-01",
+    "name": "Royal Gold Luxury Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Ivory dan emas hangat dengan mahkota, mutiara, ukiran klasik, dan lilin untuk pernikahan yang megah.",
+    "img": "/assets/thumbnails/royal-gold-luxury-01-60b95f97347d.webp"
+  },
+  {
+    "id": "rustic-boho-wedding-01",
+    "name": "Rustic Boho Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Krem hangat, sage, dan kayu dengan dedaunan kering, lentera, serta rangkaian bunga rustic.",
+    "img": "/assets/thumbnails/rustic-boho-wedding-01-5b84ec6e32c7.webp"
+  },
+  {
+    "id": "islamic-elegant-wedding-01",
+    "name": "Islamic Elegant Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Hijau zamrud, ivory, dan emas dengan lengkung geometris, lampion, bunga, serta detail cincin.",
+    "img": "/assets/thumbnails/islamic-elegant-wedding-01-ffe1c8602edf.webp"
+  },
+  {
+    "id": "celestial-moon-and-star-01",
+    "name": "Celestial Moon & Star Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Biru malam dan emas dengan bulan sabit, bintang, kristal, serta bunga untuk pernikahan yang romantis.",
+    "img": "/assets/thumbnails/celestial-moon-and-star-01-8369430ccb2d.webp"
+  },
+  {
+    "id": "platinum-aurora-01",
+    "name": "Aurora Nocturne Wedding",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Biru malam, cahaya aurora, dan detail bulan dengan cover segel surat, countdown cincin, serta galeri layar penuh.",
+    "img": "/assets/thumbnails/platinum-aurora-01-c7fef73a066b.webp"
+  },
+  {
+    "id": "platinum-champagne-01",
+    "name": "Champagne Atelier Wedding",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Ivory dan champagne dengan bingkai editorial, bunga royal, cover segel surat, countdown cincin, serta galeri layar penuh.",
+    "img": "/assets/thumbnails/platinum-champagne-01-a1769f862e54.webp"
+  },
+  {
+    "id": "platinum-sunda-01",
+    "name": "Sunda Pusaka Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Adat Sunda dengan tugu, lanskap berlapis, amplop batik, animasi dedaunan, dan galeri foto Platinum.",
+    "img": "/assets/thumbnails/platinum-sunda-01-b319aca030ac.webp"
+  },
+  {
+    "id": "platinum-jawa-01",
+    "name": "Jawa Pranaya Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Adat Jawa dengan pendopo, ukiran batik, kembar mayang, cover surat, lanskap bergerak, dan galeri foto Platinum.",
+    "img": "/assets/thumbnails/platinum-jawa-01-6b01b9b01041.webp"
+  },
+  {
+    "id": "platinum-minangkabau-01",
+    "name": "Minangkabau Pusako Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Merah dan emas Minangkabau dengan rumah adat, lanskap berlapis, amplop songket, animasi dedaunan, dan galeri foto Platinum.",
+    "img": "/assets/thumbnails/platinum-minangkabau-01-7669e352318f.webp"
+  },
+  {
+    "id": "platinum-palembang-01",
+    "name": "Palembang Sriwijaya Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Merah delima dan emas Palembang dengan tugu, tepak, pending, amplop songket, lanskap berlapis, dan galeri foto Platinum.",
+    "img": "/assets/thumbnails/platinum-palembang-01-3947d827f667.webp"
+  },
+  {
+    "id": "platinum-nusantara-01",
+    "name": "Nusantara Pusaka Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Zamrud dan emas dengan gerbang candi, lanskap tropis, bunga merah-putih, amplop batik, serta galeri foto Platinum.",
+    "img": "/assets/thumbnails/platinum-nusantara-01-3ce0fdff218a.webp"
+  },
+  {
+    "id": "olive-garden-wedding-01",
+    "name": "Olive Garden Wedding",
+    "category": "Pernikahan",
+    "description": "Kebun zaitun, bunga ivory, dan suasana hangat taman Italia.",
+    "img": "/assets/thumbnails/olive-garden-wedding-01-4dde4b3ab059.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "blue-porcelain-wedding-01",
+    "name": "Blue Porcelain Wedding",
+    "category": "Pernikahan",
+    "description": "Porselen biru putih, hydrangea, dan tata letak surat yang klasik.",
+    "img": "/assets/thumbnails/blue-porcelain-wedding-01-433a7905e2ba.webp",
+    "packageId": "gold"
+  },
+  {
+    "id": "little-safari-birthday-01",
+    "name": "Little Safari Birthday",
+    "category": "Ulang tahun",
+    "description": "Petualangan safari dengan jerapah, gajah, dan dedaunan hijau pastel.",
+    "img": "/assets/thumbnails/little-safari-birthday-01-5d34dc62bbb1.webp",
+    "packageId": "silver"
+  },
+  {
+    "id": "platinum-sakura-01",
+    "name": "Sakura Hanami Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Taman sakura pink lembut, paviliun Jepang, cover surat, lanskap berlapis, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-sakura-01-57b67b219062.webp"
+  },
+  {
+    "id": "platinum-emerald-01",
+    "name": "Emerald Conservatory Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah kaca emerald dengan detail emas, anggrek putih, cover surat, lanskap taman, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-emerald-01-ad479c62ec84.webp"
+  },
+  {
+    "id": "autumn-dahlia-wedding-01",
+    "name": "Autumn Dahlia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Dahlia tembaga, mawar peach, dan dedaunan musim gugur dengan frame lengkung hangat serta galeri masonry.",
+    "img": "/assets/thumbnails/autumn-dahlia-wedding-01-3bfac8cc57d7.webp"
+  },
+  {
+    "id": "magnolia-noir-wedding-01",
+    "name": "Magnolia Noir Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Magnolia ivory di atas charcoal dan emas champagne, cover kartu korespondensi, serta galeri tumpukan foto.",
+    "img": "/assets/thumbnails/magnolia-noir-wedding-01-a7830d260b24.webp"
+  },
+  {
+    "id": "tropical-hibiscus-wedding-01",
+    "name": "Tropical Hibiscus Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Hibiscus coral, kamboja ivory, dan daun tropis dengan nuansa teal segar, frame oval, serta galeri polaroid.",
+    "img": "/assets/thumbnails/tropical-hibiscus-wedding-01-4f040736c197.webp"
+  },
+  {
+    "id": "platinum-celeste-01",
+    "name": "Celeste Chateau Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Kastel Prancis, hydrangea biru, mawar ivory, dan langit pagi dengan cover surat serta lanskap sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-celeste-01-cbfd2f400199.webp"
+  },
+  {
+    "id": "platinum-ruby-01",
+    "name": "Ruby Palace Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Istana berkubah emas, dahlia merah delima, dan senja burgundy dengan cover surat serta galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-ruby-01-6ce7324647fd.webp"
+  },
+  {
+    "id": "platinum-oasis-01",
+    "name": "Pearl Oasis Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun oasis ivory, palem, bukit pasir, dan bunga champagne dengan cover surat serta lanskap sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-oasis-01-caa2aead857d.webp"
+  },
+  {
+    "id": "crescent-garden-khitan-01",
+    "name": "Crescent Garden Khitan",
+    "category": "Khitanan",
+    "packageId": "silver",
+    "description": "Syukuran khitan bernuansa sage dan ivory, dengan lentera, bulan sabit, serta ornamen arabesque emas.",
+    "img": "/assets/thumbnails/crescent-garden-khitan-01-3f789e421750.webp"
+  },
+  {
+    "id": "candy-carnival-birthday-01",
+    "name": "Candy Carnival Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pesta ulang tahun pastel dengan balon, kue, komidi putar, dan balon udara bergaya ilustrasi clay.",
+    "img": "/assets/thumbnails/candy-carnival-birthday-01-29463afb5400.webp"
+  },
+  {
+    "id": "crimson-lantern-imlek-01",
+    "name": "Crimson Lantern Imlek",
+    "category": "Imlek",
+    "packageId": "silver",
+    "description": "Jamuan keluarga Imlek dengan lentera merah, bunga plum ivory, peony, serta detail emas yang hangat.",
+    "img": "/assets/thumbnails/crimson-lantern-imlek-01-4de646ebd345.webp"
+  },
+  {
+    "id": "cloud-bear-aqiqah-01",
+    "name": "Cloud Bear Aqiqah",
+    "category": "Aqiqah",
+    "packageId": "silver",
+    "description": "Aqiqah lembut bernuansa powder blue dan ivory, dengan boneka beruang, awan, pita, serta bintang emas.",
+    "img": "/assets/thumbnails/cloud-bear-aqiqah-01-17d513e4318a.webp"
+  },
+  {
+    "id": "platinum-bali-01",
+    "name": "Bali Sekar Arum Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Candi bentar, palem tropis, bunga kamboja, dan ornamen Bali asli dalam cover surat serta lanskap sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-bali-01-76a79da470c8.webp"
+  },
+  {
+    "id": "platinum-betawi-01",
+    "name": "Betawi Kebaya Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah kebaya, dekor Betawi warna-warni, kain dan cucuk sanggul dengan cover surat serta taman berlapis Platinum.",
+    "img": "/assets/thumbnails/platinum-betawi-01-dc6f72226c2e.webp"
+  },
+  {
+    "id": "platinum-batak-01",
+    "name": "Batak Ulos Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah bolon, lanskap dataran tinggi, ulos dan ornamen Batak asli dengan cover surat serta galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-batak-01-df9449d53b9c.webp"
+  },
+  {
+    "id": "graduation-academy-01",
+    "name": "Graduation Academy",
+    "category": "Wisuda",
+    "packageId": "silver",
+    "description": "Undangan wisuda navy dan emas dengan laurel, toga, buku, serta kartu korespondensi yang formal.",
+    "img": "/assets/thumbnails/graduation-academy-01-7169d8a94334.webp"
+  },
+  {
+    "id": "grand-opening-atelier-01",
+    "name": "Grand Opening Atelier",
+    "category": "Grand opening",
+    "packageId": "silver",
+    "description": "Pembukaan usaha bergaya editorial ivory dan charcoal, dengan etalase butik, pita, serta detail brass.",
+    "img": "/assets/thumbnails/grand-opening-atelier-01-053246c02f8e.webp"
+  },
+  {
+    "id": "home-sweet-home-01",
+    "name": "Home Sweet Home",
+    "category": "Syukuran rumah",
+    "packageId": "silver",
+    "description": "Syukuran rumah baru bernuansa krem dan sage, dengan rumah mungil, eucalyptus, serta kunci berpita.",
+    "img": "/assets/thumbnails/home-sweet-home-01-7f431d2c0e6e.webp"
+  },
+  {
+    "id": "engagement-bloom-01",
+    "name": "Engagement Bloom",
+    "category": "Lamaran",
+    "packageId": "gold",
+    "description": "Lamaran romantis dusty pink dan ivory, dengan mawar, kotak cincin, bagian pasangan, serta cerita pertemuan.",
+    "img": "/assets/thumbnails/engagement-bloom-01-39dc3e216edd.webp"
+  },
+  {
+    "id": "dino-explorer-birthday-01",
+    "name": "Dino Explorer Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pesta dinosaurus sage dan krem, dengan brachiosaurus, triceratops, hutan kecil, dan nuansa petualangan.",
+    "img": "/assets/thumbnails/dino-explorer-birthday-01-739a65cdee1d.webp"
+  },
+  {
+    "id": "space-adventure-birthday-01",
+    "name": "Space Adventure Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Petualangan ulang tahun navy dan teal dengan roket, astronaut, rover, serta planet bergaya clay.",
+    "img": "/assets/thumbnails/space-adventure-birthday-01-d2d80cf50e94.webp"
+  },
+  {
+    "id": "princess-castle-birthday-01",
+    "name": "Princess Castle Birthday",
+    "category": "Ulang tahun",
+    "packageId": "silver",
+    "description": "Pesta kastel dongeng dusty pink dan lavender, dengan mawar ivory, angsa, mahkota, dan pita lembut.",
+    "img": "/assets/thumbnails/princess-castle-birthday-01-3336809dadfe.webp"
+  },
+  {
+    "id": "anniversary-golden-memories-01",
+    "name": "Anniversary Golden Memories",
+    "category": "Anniversary",
+    "packageId": "silver",
+    "description": "Anniversary champagne dan emas dengan mawar ivory, bingkai kenangan, lilin, serta ornamen cincin.",
+    "img": "/assets/thumbnails/anniversary-golden-memories-01-ca735804b1d0.webp"
+  },
+  {
+    "id": "ramadan-iftar-01",
+    "name": "Ramadan Iftar",
+    "category": "Buka puasa",
+    "packageId": "silver",
+    "description": "Buka puasa bernuansa plum dan emas, dengan lentera, bulan sabit, kurma, dan detail arabesque.",
+    "img": "/assets/thumbnails/ramadan-iftar-01-ce0ed92b7c15.webp"
+  },
+  {
+    "id": "halal-bihalal-01",
+    "name": "Halal Bihalal",
+    "category": "Halal bihalal",
+    "packageId": "silver",
+    "description": "Silaturahmi Idulfitri ivory dan emerald dengan ketupat, melati, pita palem, dan jamuan keluarga.",
+    "img": "/assets/thumbnails/halal-bihalal-01-0577dfac33f1.webp"
+  },
+  {
+    "id": "reunion-journal-01",
+    "name": "Reunion Journal",
+    "category": "Reuni",
+    "packageId": "silver",
+    "description": "Reuni bernuansa jurnal krem dan burgundy, dengan kamera vintage, album kulit, serta pita kenangan.",
+    "img": "/assets/thumbnails/reunion-journal-01-37b85bae8451.webp"
+  },
+  {
+    "id": "retirement-tribute-01",
+    "name": "Retirement Tribute",
+    "category": "Purna tugas",
+    "packageId": "silver",
+    "description": "Apresiasi purna tugas slate blue dan bronze, dengan laurel, pena, buku, serta jam klasik.",
+    "img": "/assets/thumbnails/retirement-tribute-01-24e211263ddc.webp"
+  },
+  {
+    "id": "corporate-gala-01",
+    "name": "Corporate Gala",
+    "category": "Acara perusahaan",
+    "packageId": "silver",
+    "description": "Malam gala charcoal dan champagne gold dengan kolom Art Deco, anggrek ivory, serta detail geometris.",
+    "img": "/assets/thumbnails/corporate-gala-01-afa4d6565843.webp"
+  },
+  {
+    "id": "amalfi-citrus-wedding-01",
+    "name": "Amalfi Citrus Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Taman citrus Mediterania dengan lemon, porselen biru, bunga ivory, dan nuansa hangat.",
+    "img": "/assets/thumbnails/amalfi-citrus-wedding-01-94be49f0b8d7.webp"
+  },
+  {
+    "id": "amethyst-orchid-wedding-01",
+    "name": "Amethyst Orchid Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Anggrek ivory dan lavender pada amethyst dengan detail emas yang elegan.",
+    "img": "/assets/thumbnails/amethyst-orchid-wedding-01-3bdea101a3f5.webp"
+  },
+  {
+    "id": "scarlet-camellia-wedding-01",
+    "name": "Scarlet Camellia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Camellia scarlet dan ivory dengan daun olive serta aksen kisi emas.",
+    "img": "/assets/thumbnails/scarlet-camellia-wedding-01-f5ada82ac90e.webp"
+  },
+  {
+    "id": "platinum-venezia-01",
+    "name": "Luna Venezia Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun bergaya Venesia, wisteria, taman malam berlapis, cover amplop, dan galeri Platinum.",
+    "img": "/assets/thumbnails/platinum-venezia-01-eccee60d4666.webp"
+  },
+  {
+    "id": "platinum-winter-01",
+    "name": "Ivory Winter Palace Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Istana ivory, pohon fir bersalju, mawar putih, lanskap musim dingin, dan galeri Platinum.",
+    "img": "/assets/thumbnails/platinum-winter-01-7b20c5b660c5.webp"
+  },
+  {
+    "id": "apricot-anemone-wedding-01",
+    "name": "Apricot Anemone Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Anemone apricot dan ivory dengan daun sage, tekstur kertas hangat, dan galeri kenangan.",
+    "img": "/assets/thumbnails/apricot-anemone-wedding-01-a854f5d07bdf.webp"
+  },
+  {
+    "id": "indigo-batik-wedding-01",
+    "name": "Indigo Batik Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Motif tekstil terinspirasi batik indigo dan ivory dengan simpul emas serta bunga melati.",
+    "img": "/assets/thumbnails/indigo-batik-wedding-01-30e35d420501.webp"
+  },
+  {
+    "id": "protea-desert-wedding-01",
+    "name": "Protea Desert Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Protea ivory dan terracotta, palem kering, serta vas tanah liat dengan nuansa gurun yang hangat.",
+    "img": "/assets/thumbnails/protea-desert-wedding-01-3bade76254be.webp"
+  },
+  {
+    "id": "platinum-willow-01",
+    "name": "Enchanted Willow Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun ivory, pohon willow, taman hutan berlapis, cover amplop, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-willow-01-fe7db96a866f.webp"
+  },
+  {
+    "id": "platinum-coral-01",
+    "name": "Coral Coast Pavilion Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun pesisir, palem, bougainvillea coral, langit matahari terbit, dan galeri Platinum.",
+    "img": "/assets/thumbnails/platinum-coral-01-540f1e8e6593.webp"
+  },
+  {
+    "id": "sunset-poppy-wedding-01",
+    "name": "Sunset Poppy Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Poppy coral dan ivory, dedaunan sage, kertas hangat, serta galeri kenangan bernuansa senja.",
+    "img": "/assets/thumbnails/sunset-poppy-wedding-01-668f4eb485ed.webp"
+  },
+  {
+    "id": "teal-lotus-wedding-01",
+    "name": "Teal Lotus Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Teratai blush dan ivory dengan daun jade, teal pekat, aksen emas, dan galeri editorial.",
+    "img": "/assets/thumbnails/teal-lotus-wedding-01-ff3906e06abe.webp"
+  },
+  {
+    "id": "chocolate-dahlia-wedding-01",
+    "name": "Chocolate Dahlia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Dahlia cokelat dan ivory, daun olive, vas keramik, serta nuansa kertas krem yang hangat.",
+    "img": "/assets/thumbnails/chocolate-dahlia-wedding-01-76bfa15cfbce.webp"
+  },
+  {
+    "id": "platinum-vineyard-01",
+    "name": "Amber Vineyard Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Pergola ivory, kebun anggur amber, cypress, langit senja, amplop interaktif, dan galeri sinematik Platinum.",
+    "img": "/assets/thumbnails/platinum-vineyard-01-487c2100327e.webp"
+  },
+  {
+    "id": "platinum-opal-01",
+    "name": "Opal Lotus Lake Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun danau ivory, teratai blush, pohon willow, lanskap aqua berlapis, dan pengalaman Platinum.",
+    "img": "/assets/thumbnails/platinum-opal-01-c8f7891799f9.webp"
+  },
+  {
+    "id": "buttercream-daisy-wedding-01",
+    "name": "Buttercream Daisy Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Daisy ivory dengan pusat kuning keemasan, chamomile, vas keramik buttercream, dan galeri kenangan.",
+    "img": "/assets/thumbnails/buttercream-daisy-wedding-01-f2325b3d2447.webp"
+  },
+  {
+    "id": "crimson-peony-wedding-01",
+    "name": "Crimson Peony Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Peony crimson dan ivory, aksen emas antik, latar burgundy, serta galeri foto spotlight.",
+    "img": "/assets/thumbnails/crimson-peony-wedding-01-d697c9e30919.webp"
+  },
+  {
+    "id": "sage-camellia-wedding-01",
+    "name": "Sage Camellia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Camellia ivory dan daun sage, kertas hijau lembut, vas porselen, serta galeri bertumpuk yang interaktif.",
+    "img": "/assets/thumbnails/sage-camellia-wedding-01-ef43cee9fea5.webp"
+  },
+  {
+    "id": "platinum-moonlit-01",
+    "name": "Moonlit Conservatory Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Rumah kaca berkubah ivory, wisteria lavender, pepohonan biru, langit bulan sabit, dan pengalaman Platinum.",
+    "img": "/assets/thumbnails/platinum-moonlit-01-3ae800c5d9be.webp"
+  },
+  {
+    "id": "platinum-azure-01",
+    "name": "Azure Cliff Estate Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Vila ivory tepi laut, pohon olive, bougainvillea putih, tebing Mediterania, dan lanskap Platinum berlapis.",
+    "img": "/assets/thumbnails/platinum-azure-01-36bad774feab.webp"
+  },
+  {
+    "id": "ivory-tulip-wedding-01",
+    "name": "Ivory Tulip Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Tulip ivory, daun pistachio, porselen putih, dan nuansa kertas champagne yang lembut.",
+    "img": "/assets/thumbnails/ivory-tulip-wedding-01-d3e6d7575db8.webp"
+  },
+  {
+    "id": "dusty-blue-delphinium-wedding-01",
+    "name": "Dusty Blue Delphinium Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Delphinium dusty blue, mawar ivory, vas porselen biru, dan galeri editorial bernuansa powder blue.",
+    "img": "/assets/thumbnails/dusty-blue-delphinium-wedding-01-eca97f05c41c.webp"
+  },
+  {
+    "id": "copper-zinnia-wedding-01",
+    "name": "Copper Zinnia Wedding",
+    "category": "Pernikahan",
+    "packageId": "gold",
+    "description": "Zinnia copper dan ivory, vas tembaga, aksen bronze, serta galeri spotlight dengan latar cocoa.",
+    "img": "/assets/thumbnails/copper-zinnia-wedding-01-8f8d52609a37.webp"
+  },
+  {
+    "id": "platinum-bamboo-01",
+    "name": "Bamboo Serenity Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun ivory beratap lengkung, rumpun bambu, anggrek putih, bukit jade berkabut, dan pengalaman Platinum.",
+    "img": "/assets/thumbnails/platinum-bamboo-01-ec26ac02e6d6.webp"
+  },
+  {
+    "id": "platinum-marigold-01",
+    "name": "Marigold Courtyard Platinum",
+    "category": "Pernikahan",
+    "packageId": "platinum",
+    "description": "Paviliun sandstone ivory, marigold saffron, pohon delima, bukit pasir berlapis, dan langit senja Platinum.",
+    "img": "/assets/thumbnails/platinum-marigold-01-306cdaab7fdc.webp"
+  }
+]

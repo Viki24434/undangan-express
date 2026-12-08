@@ -1,0 +1,2030 @@
+{
+  "elegant-gold-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-gold",
+    "palette": [
+      "#151b18",
+      "#d2b77b",
+      "#202820"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 2,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 2,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "botanical-sage-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-botanical",
+    "palette": [
+      "#17251d",
+      "#c6b875",
+      "#24362a"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 1,
+      "couple": 1,
+      "story": 1,
+      "countdown": 1,
+      "gallery": 1,
+      "gift": 1,
+      "wishes": 1
+    }
+  },
+  "pastel-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-birthday",
+    "palette": [
+      "#f4dfe7",
+      "#a64d70",
+      "#eacbd8"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 1,
+      "countdown": 1,
+      "gallery": 1,
+      "wishes": 1
+    }
+  },
+  "rose-romance-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-rose",
+    "palette": [
+      "#2b1721",
+      "#e5a6b6",
+      "#422332"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "gift": 1,
+      "wishes": 2
+    }
+  },
+  "midnight-celestial-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-midnight",
+    "palette": [
+      "#131d35",
+      "#dfc48c",
+      "#202c48"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 1,
+      "couple": 2,
+      "story": 1,
+      "countdown": 2,
+      "gallery": 1,
+      "gift": 2,
+      "wishes": 1
+    }
+  },
+  "terracotta-bloom-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-terracotta",
+    "palette": [
+      "#2d1a15",
+      "#e1a477",
+      "#46291f"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 2,
+      "story": 1,
+      "countdown": 2,
+      "gallery": 1,
+      "gift": 2,
+      "wishes": 1
+    }
+  },
+  "ivory-pearl-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-ivory",
+    "palette": [
+      "#e9e2d3",
+      "#806b46",
+      "#dcd3c1"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "gift": 1,
+      "wishes": 2
+    }
+  },
+  "little-moon-aqiqah-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-little-moon",
+    "palette": [
+      "#dbe8f3",
+      "#547da4",
+      "#c7d9eb"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "wishes": 1
+    }
+  },
+  "emerald-khitan-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-emerald",
+    "palette": [
+      "#123c32",
+      "#d3bd77",
+      "#1d4d40"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "countdown": 2,
+      "gallery": 1,
+      "wishes": 2
+    }
+  },
+  "cosmic-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-cosmic",
+    "palette": [
+      "#201a3b",
+      "#c0a1f3",
+      "#30264f"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 2,
+      "gallery": 2,
+      "wishes": 2
+    }
+  },
+  "lavender-vow-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-lavender",
+    "palette": [
+      "#211b2d",
+      "#c5aadf",
+      "#332942"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 1,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "coastal-promise-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-coastal",
+    "palette": [
+      "#142b32",
+      "#9bcac5",
+      "#1d4148"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 2,
+      "couple": 1,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "gift": 1,
+      "wishes": 1
+    }
+  },
+  "garden-party-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-garden-party",
+    "palette": [
+      "#e9ead8",
+      "#9d6248",
+      "#d9dfc2"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "countdown": 2,
+      "gallery": 1,
+      "wishes": 2
+    }
+  },
+  "sunflower-vow-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-sunflower",
+    "palette": [
+      "#302716",
+      "#e0b94f",
+      "#493a1c"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 2,
+      "couple": 2,
+      "story": 1,
+      "countdown": 2,
+      "gallery": 1,
+      "gift": 2,
+      "wishes": 1
+    }
+  },
+  "burgundy-vow-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-burgundy",
+    "palette": [
+      "#32131f",
+      "#d9ad78",
+      "#4b1c2d"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 1
+    }
+  },
+  "pink-blush-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-pink-blush",
+    "palette": [
+      "#3b192c",
+      "#e6a3bd",
+      "#57263f"
+    ],
+    "components": {
+      "cover": 1,
+      "hero": 1,
+      "couple": 3,
+      "story": 1,
+      "countdown": 2,
+      "gallery": 3,
+      "gift": 1,
+      "wishes": 2
+    }
+  },
+  "sunda-siger-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-sunda-siger",
+    "palette": [
+      "#17251d",
+      "#d8b66d",
+      "#24382d"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "jawa-paes-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-jawa-paes",
+    "palette": [
+      "#211912",
+      "#d6b16e",
+      "#493521"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "black-gold-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-black-gold",
+    "palette": [
+      "#111111",
+      "#d8b76a",
+      "#24211b"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 2,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "white-gold-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-white-gold",
+    "palette": [
+      "#fffdf7",
+      "#a5813f",
+      "#f1e8d4"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 1,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "minangkabau-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-minangkabau",
+    "palette": [
+      "#35120e",
+      "#dfb764",
+      "#581c17"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "betawi-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-betawi",
+    "palette": [
+      "#102b23",
+      "#e0bb6a",
+      "#8b302d"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "bali-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-bali",
+    "palette": [
+      "#faf3e7",
+      "#a37835",
+      "#d9b998"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "palembang-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-palembang",
+    "palette": [
+      "#391016",
+      "#e5bd70",
+      "#601c26"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "makasar-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-makasar",
+    "palette": [
+      "#0b302b",
+      "#dfbc6d",
+      "#19483c"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "batak-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-batak",
+    "palette": [
+      "#191717",
+      "#ceaa75",
+      "#872f2b"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 2,
+      "story": 1,
+      "countdown": 2,
+      "gallery": 1,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "aceh-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-aceh",
+    "palette": [
+      "#21140f",
+      "#e3b653",
+      "#7e251e"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "papua-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-papua",
+    "palette": [
+      "#f0e2cf",
+      "#83502f",
+      "#dfc6a6"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "cream-pink-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-cream-pink-birthday",
+    "palette": [
+      "#fff7e9",
+      "#c46e8e",
+      "#f5d9e2"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 1,
+      "gallery": 2,
+      "wishes": 2
+    }
+  },
+  "black-gold-luxury-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-black-gold-luxury-birthday",
+    "palette": [
+      "#101010",
+      "#d6b66e",
+      "#282219"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "wishes": 2
+    }
+  },
+  "cute-boy-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-cute-boy-birthday",
+    "palette": [
+      "#edf8ff",
+      "#3282b5",
+      "#d4eee5"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "countdown": 1,
+      "gallery": 2,
+      "wishes": 2
+    }
+  },
+  "cute-girl-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-cute-girl-birthday",
+    "palette": [
+      "#fff1f6",
+      "#b86695",
+      "#eadcf5"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 1,
+      "gallery": 1,
+      "wishes": 2
+    }
+  },
+  "rose-gold-elegant-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-rose-gold-elegant-birthday",
+    "palette": [
+      "#fcf3ec",
+      "#a86c59",
+      "#ecd7cb"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "wishes": 2
+    }
+  },
+  "royal-gold-luxury-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-royal-gold-luxury",
+    "palette": [
+      "#f7efdc",
+      "#98702e",
+      "#e8d5ad"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "rustic-boho-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-rustic-boho",
+    "palette": [
+      "#f4ecdf",
+      "#98714f",
+      "#6e7960"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 1,
+      "countdown": 1,
+      "gallery": 2,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "islamic-elegant-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-islamic-elegant",
+    "palette": [
+      "#12362d",
+      "#d9ba78",
+      "#f4eddf"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 2,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "celestial-moon-and-star-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-celestial-moon-star",
+    "palette": [
+      "#101b33",
+      "#d4b574",
+      "#1b2b49"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 2,
+      "story": 2,
+      "countdown": 2,
+      "gallery": 3,
+      "gift": 2,
+      "wishes": 2
+    }
+  },
+  "platinum-aurora-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-aurora",
+    "palette": [
+      "#101b2b",
+      "#c9bc98",
+      "#1c2b3e"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-champagne-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-champagne",
+    "palette": [
+      "#f7f1e7",
+      "#926f40",
+      "#eae0cf"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-sunda-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-sunda",
+    "palette": [
+      "#17251d",
+      "#d8b66d",
+      "#24382d"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-jawa-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-jawa",
+    "palette": [
+      "#211912",
+      "#d6b16e",
+      "#33261b"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-minangkabau-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-minangkabau",
+    "palette": [
+      "#35120e",
+      "#dfb764",
+      "#581c17"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-palembang-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-palembang",
+    "palette": [
+      "#391016",
+      "#e5bd70",
+      "#601c26"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-nusantara-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-nusantara",
+    "palette": [
+      "#142b24",
+      "#e2bc70",
+      "#203f32"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "olive-garden-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-olive-garden",
+    "palette": [
+      "#f8f6ec",
+      "#747b45",
+      "#e9ecdb"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 5,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "blue-porcelain-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-blue-porcelain",
+    "palette": [
+      "#f7f8f5",
+      "#52749e",
+      "#e5edf4"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 8,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 3,
+      "closing": 2
+    }
+  },
+  "little-safari-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-little-safari-birthday",
+    "palette": [
+      "#fff8e8",
+      "#94692d",
+      "#edf0dc"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "countdown": 1,
+      "gallery": 6,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "platinum-sakura-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-sakura",
+    "palette": [
+      "#fff7f4",
+      "#a76373",
+      "#f2e2df"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-emerald-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-emerald",
+    "palette": [
+      "#102e29",
+      "#d5b77d",
+      "#1c4037"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "autumn-dahlia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-autumn-dahlia",
+    "palette": [
+      "#fff7ed",
+      "#a65936",
+      "#f0dfcd"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 6,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "magnolia-noir-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-magnolia-noir",
+    "palette": [
+      "#1e2422",
+      "#cdb582",
+      "#2b3330"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 9,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 3,
+      "closing": 2
+    }
+  },
+  "tropical-hibiscus-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-tropical-hibiscus",
+    "palette": [
+      "#f4faf5",
+      "#bd6759",
+      "#dfede4"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 7,
+      "gift": 1,
+      "wishes": 1,
+      "intro": 1,
+      "closing": 1
+    }
+  },
+  "platinum-celeste-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-celeste",
+    "palette": [
+      "#f2f6fb",
+      "#8e7451",
+      "#dfe8f2"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-ruby-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-ruby",
+    "palette": [
+      "#2c1422",
+      "#dbb777",
+      "#462533"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-oasis-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-oasis",
+    "palette": [
+      "#fcf5e8",
+      "#9a7950",
+      "#eae0cb"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 2,
+      "story": 3,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "crescent-garden-khitan-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-crescent-khitan",
+    "palette": [
+      "#f4f6ec",
+      "#8a7144",
+      "#e4ead9"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 2,
+      "gallery": 6,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "candy-carnival-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-candy-birthday",
+    "palette": [
+      "#fff5ee",
+      "#a65c7c",
+      "#f3e2ec"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "intro": 1,
+      "countdown": 4,
+      "gallery": 7,
+      "wishes": 1,
+      "closing": 3
+    }
+  },
+  "crimson-lantern-imlek-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-crimson-imlek",
+    "palette": [
+      "#681e29",
+      "#e5c17e",
+      "#802d37"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 9,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "cloud-bear-aqiqah-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-cloud-aqiqah",
+    "palette": [
+      "#f5f7fa",
+      "#6c85a1",
+      "#e3ebf2"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 8,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "platinum-bali-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-bali",
+    "palette": [
+      "#faf3e7",
+      "#a37835",
+      "#eddfc9"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-betawi-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-betawi",
+    "palette": [
+      "#102b23",
+      "#e0bb6a",
+      "#1c3c30"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 2,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "platinum-batak-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-batak",
+    "palette": [
+      "#191717",
+      "#ceaa75",
+      "#302322"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum",
+      "adat": true
+    }
+  },
+  "graduation-academy-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-graduation-academy",
+    "palette": [
+      "#17263f",
+      "#d5b778",
+      "#233753"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 9,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "grand-opening-atelier-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-grand-opening-atelier",
+    "palette": [
+      "#faf6ee",
+      "#8e744f",
+      "#e9e6d8"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 2,
+      "gallery": 8,
+      "wishes": 2,
+      "closing": 2
+    }
+  },
+  "home-sweet-home-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-home-sweet-home",
+    "palette": [
+      "#faf6e9",
+      "#8b7448",
+      "#e7ebd9"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 7,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "engagement-bloom-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-engagement-bloom",
+    "palette": [
+      "#fff6f1",
+      "#a76476",
+      "#f0dfe0"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 2,
+      "story": 3,
+      "countdown": 3,
+      "gallery": 11,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "dino-explorer-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-dino-explorer",
+    "palette": [
+      "#f6f5e9",
+      "#8b653d",
+      "#e3ead4"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 1,
+      "countdown": 4,
+      "gallery": 6,
+      "wishes": 1,
+      "closing": 3
+    }
+  },
+  "space-adventure-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-space-adventure",
+    "palette": [
+      "#14263b",
+      "#e1ae68",
+      "#233d52"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 10,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "princess-castle-birthday-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-princess-castle",
+    "palette": [
+      "#fff5f2",
+      "#a76584",
+      "#f1e2ee"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 7,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "anniversary-golden-memories-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-golden-memories",
+    "palette": [
+      "#fbf6e9",
+      "#957345",
+      "#eae2ce"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 2,
+      "gallery": 11,
+      "wishes": 2,
+      "closing": 2
+    }
+  },
+  "ramadan-iftar-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-ramadan-iftar",
+    "palette": [
+      "#37233d",
+      "#dfba79",
+      "#50334e"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 8,
+      "wishes": 2,
+      "closing": 3
+    }
+  },
+  "halal-bihalal-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-halal-bihalal",
+    "palette": [
+      "#f6f5e9",
+      "#8b7446",
+      "#e2ebda"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "intro": 1,
+      "countdown": 2,
+      "gallery": 7,
+      "wishes": 1,
+      "closing": 3
+    }
+  },
+  "reunion-journal-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-reunion-journal",
+    "palette": [
+      "#fbf3e6",
+      "#945445",
+      "#efe0cd"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 1,
+      "gallery": 11,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "retirement-tribute-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-retirement-tribute",
+    "palette": [
+      "#f1f4f6",
+      "#947249",
+      "#dfe7ec"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 3,
+      "gallery": 9,
+      "wishes": 2,
+      "closing": 2
+    }
+  },
+  "corporate-gala-01": {
+    "version": 1,
+    "kind": "celebration",
+    "style": "invitation-corporate-gala",
+    "palette": [
+      "#202222",
+      "#d4b47a",
+      "#343936"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "intro": 2,
+      "countdown": 4,
+      "gallery": 10,
+      "wishes": 3,
+      "closing": 2
+    }
+  },
+  "amalfi-citrus-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-amalfi-citrus",
+    "palette": [
+      "#fff9e9",
+      "#a27a31",
+      "#e8edda"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 6,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "amethyst-orchid-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-amethyst-orchid",
+    "palette": [
+      "#30233f",
+      "#d0b58b",
+      "#493451"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 9,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "scarlet-camellia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-scarlet-camellia",
+    "palette": [
+      "#fff6ed",
+      "#ae5149",
+      "#f0dfd6"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 11,
+      "gift": 1,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "platinum-venezia-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-venezia",
+    "palette": [
+      "#182b43",
+      "#c7b18b",
+      "#293c55"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-winter-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-winter",
+    "palette": [
+      "#f1f7fa",
+      "#937d59",
+      "#deeaf0"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "apricot-anemone-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-apricot-anemone",
+    "palette": [
+      "#fff5e9",
+      "#b17450",
+      "#f0e0cf"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 6,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "indigo-batik-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-indigo-batik",
+    "palette": [
+      "#192c4a",
+      "#d0af73",
+      "#2a405d"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 9,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "protea-desert-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-protea-desert",
+    "palette": [
+      "#faf0df",
+      "#a66a45",
+      "#ecdecb"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 11,
+      "gift": 1,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "platinum-willow-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-willow",
+    "palette": [
+      "#183a32",
+      "#cab17a",
+      "#2b5042"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-coral-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-coral",
+    "palette": [
+      "#fff5ec",
+      "#a67657",
+      "#ede3d4"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "sunset-poppy-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-sunset-poppy",
+    "palette": [
+      "#fff6eb",
+      "#b45e43",
+      "#f0dfcc"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 7,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "teal-lotus-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-teal-lotus",
+    "palette": [
+      "#143e42",
+      "#d1b47e",
+      "#255357"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 8,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "chocolate-dahlia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-chocolate-dahlia",
+    "palette": [
+      "#faf1e4",
+      "#956343",
+      "#eaddca"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 2,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 11,
+      "gift": 1,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "platinum-vineyard-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-vineyard",
+    "palette": [
+      "#fff1d9",
+      "#a97538",
+      "#eaddc4"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-opal-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-opal",
+    "palette": [
+      "#edf5ee",
+      "#ac8d5c",
+      "#dae9df"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "buttercream-daisy-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-buttercream-daisy",
+    "palette": [
+      "#fff7df",
+      "#aa8143",
+      "#f1e4bc"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 2,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 6,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "crimson-peony-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-crimson-peony",
+    "palette": [
+      "#381c2a",
+      "#d2ad75",
+      "#522738"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 10,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "sage-camellia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-sage-camellia",
+    "palette": [
+      "#f0f4e8",
+      "#8b774f",
+      "#dfe7d3"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 1,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 9,
+      "gift": 1,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "platinum-moonlit-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-moonlit",
+    "palette": [
+      "#18263f",
+      "#d0bea0",
+      "#2a3d5c"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-azure-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-azure",
+    "palette": [
+      "#eff7f5",
+      "#9d8659",
+      "#dcebe7"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "ivory-tulip-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-ivory-tulip",
+    "palette": [
+      "#f8f5e9",
+      "#8a7447",
+      "#e8ead9"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 1,
+      "couple": 1,
+      "story": 3,
+      "countdown": 2,
+      "gallery": 7,
+      "gift": 3,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "dusty-blue-delphinium-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-dusty-blue-delphinium",
+    "palette": [
+      "#edf3fa",
+      "#60789c",
+      "#dce6f2"
+    ],
+    "components": {
+      "cover": 4,
+      "hero": 4,
+      "couple": 2,
+      "story": 2,
+      "countdown": 4,
+      "gallery": 8,
+      "gift": 1,
+      "wishes": 2,
+      "intro": 2,
+      "closing": 3
+    }
+  },
+  "copper-zinnia-wedding-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-copper-zinnia",
+    "palette": [
+      "#342820",
+      "#d2a071",
+      "#4b382c"
+    ],
+    "components": {
+      "cover": 2,
+      "hero": 2,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 10,
+      "gift": 2,
+      "wishes": 3,
+      "intro": 2,
+      "closing": 2
+    }
+  },
+  "platinum-bamboo-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-bamboo",
+    "palette": [
+      "#f0f5e7",
+      "#7b704b",
+      "#dfe9d7"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 1,
+      "story": 2,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  },
+  "platinum-marigold-01": {
+    "version": 1,
+    "kind": "wedding",
+    "style": "invitation-platinum-marigold",
+    "palette": [
+      "#fff0dc",
+      "#a96635",
+      "#f0ddc4"
+    ],
+    "components": {
+      "cover": 3,
+      "hero": 3,
+      "couple": 3,
+      "story": 4,
+      "countdown": 3,
+      "gallery": 4,
+      "gift": 2,
+      "wishes": 2,
+      "experience": "platinum"
+    }
+  }
+}

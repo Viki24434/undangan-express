@@ -1,0 +1,20 @@
+{
+  "name": "undangan-express",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "setup": "node src/setup.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.24.5",
+    "bcryptjs": "^3.0.3",
+    "sharp": "^0.35.5"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
