@@ -1,6 +1,12 @@
 ﻿# Undangan Express
 
-Backend Express untuk frontend React di repositori `undangan`. Keduanya dideploy sebagai Web App yang terpisah. Frontend meneruskan `/api` ke backend agar cookie admin dan URL gambar lama tetap bekerja pada domain frontend.
+Backend Express untuk frontend React di repositori `undangan`. Frontend, backend, dan aset publik punya tujuan deploy masing-masing.
+
+| Komponen | Domain | Sumber |
+| --- | --- | --- |
+| Frontend | `ciptala.com` | Repositori `undangan` |
+| Backend | `api.ciptala.com` | Repositori `undangan-express` |
+| Aset publik | `assets.ciptala.com` | Folder atau repositori `ciptala-assets` |
 
 ## Deploy backend
 
@@ -19,15 +25,25 @@ Backend Express untuk frontend React di repositori `undangan`. Keduanya dideploy
 | `INITIALIZE_DB` | `true` pada deploy pertama untuk menyiapkan tabel dan seed. Hapus setelah setup selesai |
 | `ALLOW_ADMIN_SETUP` | `true` sementara jika perlu membuat admin baru. Akun dari database lama bisa langsung login |
 
-`DATA_PATH` berisi `uploads/`, `guest-photos/`, dan `customer-submissions/`. Proses Node perlu izin baca dan tulis ke folder tersebut. `PUBLIC_API_URL` dibiarkan kosong agar link media dan preview dibuat melalui `/api` di domain frontend. Untuk uji di domain sementara, isi `PUBLIC_SITE_URL` dengan origin domain sementara. `CORS_ORIGINS` bersifat opsional untuk origin tambahan.
+`DATA_PATH` berisi `uploads/`, `guest-photos/`, dan `customer-submissions/`. Proses Node perlu izin baca dan tulis ke folder tersebut. Jika frontend memakai proxy `/api`, `PUBLIC_API_URL` boleh kosong. Jika frontend memakai Vite statis, gunakan `PUBLIC_API_URL=https://api.ciptala.com/api` agar metadata dari backend menunjuk ke URL API yang bisa dibuka. Untuk uji di domain sementara, isi `PUBLIC_SITE_URL` dengan origin domain sementara. `CORS_ORIGINS` bersifat opsional untuk origin tambahan.
+
+## Deploy aset publik
+
+1. Buat situs HTML terpisah untuk `assets.ciptala.com` di Hostinger.
+2. Deploy isi `ciptala-assets` ke root situs aset. Pertahankan folder `assets/`, `audio/`, `downloads/`, dan file `.htaccess` di root yang sama. Gunakan [integrasi Git Hostinger](https://www.hostinger.com/support/1583302-how-to-deploy-a-git-repository-in-hostinger/) jika folder aset punya repositori sendiri.
+3. Buka [contoh gambar](https://assets.ciptala.com/assets/brand/logo-symbol.png) dan [contoh audio](https://assets.ciptala.com/audio/canon-in-d.mp3) sebelum mengaktifkan pengalihan dari frontend. Halaman utama situs aset sengaja kosong.
+4. Di environment frontend, set `PUBLIC_ASSET_ORIGIN=https://assets.ciptala.com`, lalu redeploy. Checkout frontend tanpa folder aset juga otomatis memakai origin tersebut sebagai default.
+5. Cek URL lama seperti `https://ciptala.com/assets/brand/logo-symbol.png`. Respons `302` seharusnya menuju file yang sama di subdomain aset. Cek juga audio dan unduhan Excel.
+
+`public/assets`, `public/audio`, dan `public/downloads` diabaikan Git frontend. Salinan lokal boleh dipakai untuk pengembangan. Untuk menambah atau memperbarui file publik, deploy perubahan dari `ciptala-assets`. Nama file dan path harus cocok dengan yang dirujuk frontend. Foto unggahan pelanggan tetap disimpan oleh backend di `DATA_PATH`.
 
 ## Deploy frontend
 
-Hubungkan repositori `undangan` ke Web App untuk domain frontend, misalnya `ciptala.com`. Gunakan preset **Other (Lainnya)** dengan **Node.js 24.x**, build command **`npm run build`**, dan entry file **`scripts/serve-hostinger.js`**. Biarkan Output directory kosong jika opsional agar entry file dan `dist` berada dalam deployment aplikasi Node yang sama. Isi `BACKEND_URL=https://api.ciptala.com` dan `VITE_API_URL=/api` di environment Web App frontend. Build Vite menghasilkan `dist`, lalu entry file menyajikannya dan meneruskan API ke backend.
+Untuk frontend statis, hubungkan repositori `undangan` ke Web App `ciptala.com`. Pilih preset **Vite**, **Node.js 24.x**, build command **`npm run build`**, dan output **`dist`**. Isi `VITE_API_URL=https://api.ciptala.com/api` dan `PUBLIC_ASSET_ORIGIN=https://assets.ciptala.com` di environment frontend. Setelah deploy, cek halaman utama, katalog, login admin, dan satu URL aset. Health check API ada di `https://api.ciptala.com/api/health`.
 
-Preset **Express** pada hPanel dapat menampilkan Entry file saja. Entry frontend memerlukan `dist/index.html` saat startup. Preset **Vite** dapat menyajikan frontend statis dengan `VITE_API_URL=https://api.ciptala.com/api`, tetapi rute proxy `/api` dan metadata undangan `/u/...` perlu ditangani terpisah.
+Jika perlu meneruskan `/api` dari domain frontend atau menghasilkan metadata preview link `/u/...` di server, gunakan preset **Other (Lainnya)** dengan **Node.js 24.x**, build command **`npm run build`**, dan entry file **`scripts/serve-hostinger.js`**. Biarkan Output directory kosong jika opsional. Isi `BACKEND_URL=https://api.ciptala.com`, `VITE_API_URL=/api`, dan `PUBLIC_ASSET_ORIGIN=https://assets.ciptala.com`. Entry file menyajikan `dist` dan meneruskan API ke backend. Preset **Express** dapat menampilkan Entry file saja, sementara entry frontend ini memerlukan `dist/index.html` saat startup.
 
-Setelah deploy, cek `/api/health` dari domain frontend, login admin, dan buka satu undangan terbit.
+Setelah deploy dengan proxy, cek `/api/health` dari domain frontend, login admin, dan buka satu undangan terbit.
 
 [Panduan Web App Hostinger](https://www.hostinger.com/support/how-to-deploy-a-nodejs-website-in-hostinger/)
 
